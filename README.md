@@ -5,7 +5,7 @@ Aero aesthetic and the glossy interfaces of the 2000s.
 
 ## Preview
 
-![Frutiger Aero Spotify Theme](screenshots/preview.png)
+![Frutiger Aero Spotify Theme](preview.png)
 
 ## Features
 
